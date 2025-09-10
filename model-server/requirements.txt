@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+transformers>=4.34.0
+torch; platform_system != "Windows"
+sentencepiece
+accelerate
+python-multipart

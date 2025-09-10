@@ -1,0 +1,10 @@
+{
+  "name": "chat-githubbot-meta",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "app:install": "cd app && npm ci && cd renderer && npm ci",
+    "app:dev": "cd app && cd renderer && npm run dev & cd .. && npm run electron:dev",
+    "model:run": "cd model-server && python app.py"
+  }
+}
